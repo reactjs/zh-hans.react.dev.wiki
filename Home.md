@@ -10,4 +10,4 @@ Please ask @tesseralis for permission to contribute.
 
 Make sure to check the [glossary](https://github.com/reactjs/ch.reactjs.org/blob/master/content/docs/reference-glossary.md) (once it's translated) to make sure terms are consistent through your translations.
 
-For a reference translation, you can download or view the translations from [Crowdin](https://crowdin.com/project/react)
+For a reference translation, you can download or view the translations from [Crowdin](https://crowdin.com/project/react), or look at the [previous maintained fork](https://github.com/discountry/react).
