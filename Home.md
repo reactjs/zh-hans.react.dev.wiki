@@ -1,4 +1,4 @@
-Welcome to the React Chinese Language Translation!
+Welcome to the React Simplified Chinese Language Translation!
 
 # Work spreadsheet
 
