@@ -1,1 +1,13 @@
-Welcome to the cn.reactjs.org wiki!
+Welcome to the React Chinese Language Translation!
+
+# Work spreadsheet
+
+You can check the following spreadsheet for pages that need to be translated:
+
+https://drive.google.com/open?id=1bTaCO4I1Hu1hxBxMFc0ZDmlUwgSMlkltxccYz8ZmWmA
+
+Please ask @tesseralis for permission to contribute.
+
+Make sure to check the [glossary](https://github.com/reactjs/ch.reactjs.org/blob/master/content/docs/reference-glossary.md) (once it's translated) to make sure terms are consistent through your translations.
+
+For a reference translation, you can download or view the translations from [Crowdin](https://crowdin.com/project/react)
