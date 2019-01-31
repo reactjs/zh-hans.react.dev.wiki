@@ -6,7 +6,7 @@ You can check the following spreadsheet for pages that need to be translated:
 
 https://drive.google.com/open?id=1bTaCO4I1Hu1hxBxMFc0ZDmlUwgSMlkltxccYz8ZmWmA
 
-Please ask @tesseralis for permission to contribute.
+Please update what you're working on so people don't duplicate work. If you don't have access, ask @tesseralis for editing permissions.
 
 Make sure to check the [glossary](https://github.com/reactjs/ch.reactjs.org/blob/master/content/docs/reference-glossary.md) (once it's translated) to make sure terms are consistent through your translations.
 
