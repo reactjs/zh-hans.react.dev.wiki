@@ -4,7 +4,7 @@ Welcome to the React Chinese Language Translation!
 
 You can check the following spreadsheet for pages that need to be translated:
 
-https://docs.google.com/spreadsheets/d/1DJweb5z-ICDCfmGQbrZvB18Pbo83w606ACfKEcaxpx4/edit?usp=sharing
+https://drive.google.com/open?id=1bTaCO4I1Hu1hxBxMFc0ZDmlUwgSMlkltxccYz8ZmWmA
 
 Please ask @tesseralis for permission to contribute.
 
