@@ -1,9 +1,36 @@
 ## 空格问题
 
 * 中文与英文之间加空格
+  
+  ✅
+  > 从 16.8.0 开始，React 在以下模块中包含了 React Hooks 的稳定实现：
+
+  ❌
+  > 从 16.8.0 开始，React在以下模块中包含了React Hooks的稳定实现：
+
 * 中文与数字之间加空格
+
+  ✅
+  > 从 16.8.0 开始，React 在以下模块中包含了 React Hooks 的稳定实现：
+  ❌
+  > 从16.8.0开始，React 在以下模块中包含了 React Hooks 的稳定实现：
+
 * 数字与单位之间加空格
+    
+  ✅
+  > 今天达到了 39.5 ° 的高温
+
+  ❌
+  > 今天达到了 39.5° 的高温
+  
 * 全角（中文）符号与其他字符间不加空格，半角（英文）符号与其他字符间加空格
+
+  ✅
+  > 如果组件实现了 `getSnapshotBeforeUpdate()` 生命周期（不常用），则它的返回值将作为 `componentDidUpdate()` 的第三个参数“snapshot”参数传递。否则此参数将为 undefined。
+
+  ❌
+  > 如果组件实现了`getSnapshotBeforeUpdate()`生命周期（不常用），则它的返回值将作为`componentDidUpdate()`的第三个参数 “snapshot” 参数传递。否则此参数将为 undefined。
+
 * 链接与正文之间不需要有空格，链接中包含英文除外，根据英文位置决定
 
 ## 符号标点
@@ -37,7 +64,7 @@
 
 * 译注引用采用上角标的形式，译注请放置在文章最下方
 
-  ```
+  ```markdown
   当你试图渲染一个 DOM 元素，并且它的 aria-* 属性不存在于 WAI<sup><a href="#note1">[1]</a></sup>-ARIA<sup><a href="#note2">[2]</a></sup> [规范](https://www.w3.org/TR/wai-aria-1.1/#states_and_properties)中时，会出现 invalid-aria-prop 警告。
   
 
