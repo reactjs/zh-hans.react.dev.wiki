@@ -1,3 +1,4 @@
+以下规范基于[中文文案排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-CN.md)修改而成。翻译前，请认真熟记此文档，以免提交不符合规范的翻译。
 ## 空格问题
 
 * 中文与英文之间加空格
