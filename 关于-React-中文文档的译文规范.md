@@ -27,3 +27,8 @@
 ## 代码
 
 * 代码中的注释与内容一并翻译
+
+## PR 标题
+
+* 请修改为 docs(cn): translate 完整的文件路径 into Chinese
+* PR 不要出现中文
