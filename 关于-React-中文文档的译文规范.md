@@ -31,4 +31,18 @@
 ## PR 标题
 
 * 请修改为 docs(cn): translate 完整的文件路径 into Chinese
-* PR 不要出现中文
+* PR 标题不要出现中文
+
+## 译注
+
+* 译注引用采用上角标的形式，译注请放置在文章最下方
+
+  ```
+  当你试图渲染一个 DOM 元素，并且它的 aria-* 属性不存在于 WAI<sup><a href="#note1">[1]</a></sup>-ARIA<sup><a href="#note2">[2]</a></sup> [规范](https://www.w3.org/TR/wai-aria-1.1/#states_and_properties)中时，会出现 invalid-aria-prop 警告。
+  
+
+  **译注：**
+
+  <a name="note1"></a> [1] WAI：Web Accessibility Initiative，Web 无障碍计划<br>
+  <a name="note2"></a> [2] ARIA：Accessible Rich Internet Application，无障碍丰富互联网应用程序
+  ```
