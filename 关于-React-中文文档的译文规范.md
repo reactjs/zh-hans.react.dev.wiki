@@ -25,6 +25,8 @@
   
 * 全角（中文）符号与其他字符间不加空格，半角（英文）符号与其他字符间加空格
 
+  注：`` 为半角符号
+
   ✅
   > 如果组件实现了 `getSnapshotBeforeUpdate()` 生命周期（不常用），则它的返回值将作为 `componentDidUpdate()` 的第三个参数“snapshot”参数传递。否则此参数将为 undefined。
 
@@ -32,6 +34,13 @@
   > 如果组件实现了`getSnapshotBeforeUpdate()`生命周期（不常用），则它的返回值将作为`componentDidUpdate()`的第三个参数 “snapshot” 参数传递。否则此参数将为 undefined。
 
 * 链接与正文之间不需要有空格，链接中包含英文除外，根据英文位置决定
+
+  ✅
+  > 这是 [React Hook](https://zh-hans.reactjs.org/docs/hooks-state.html) 中关于 `useState` 的介绍。你可以在[函数组件](https://zh-hans.reactjs.org/docs/components-and-props.html)中使用 `state`。
+
+  ❌
+  > 这是[React Hook 中](https://zh-hans.reactjs.org/docs/hooks-state.html)中关于 `useState` 的介绍。你可以在[函数组件](https://zh-hans.reactjs.org/docs/components-and-props.html)中使用 `state`。
+  
 
 ## 符号标点
 
