@@ -1,6 +1,16 @@
 >以下规范基于[中文文案排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md)修改而成。翻译前，请认真熟记此文档，以免提交不符合规范的翻译。
 ## 空格问题
 
+* 全角（中文）符号与其他字符间不加空格，半角（英文）符号与其他字符间加空格（**空格问题优先遵循此原则**）
+
+  注：`` 为半角符号
+
+  ✅
+  > 如果组件实现了 `getSnapshotBeforeUpdate()` 生命周期（不常用），则它的返回值将作为 `componentDidUpdate()` 的第三个参数“snapshot”参数传递。否则此参数将为 undefined。
+
+  ❌
+  > 如果组件实现了`getSnapshotBeforeUpdate()`生命周期（不常用），则它的返回值将作为`componentDidUpdate()`的第三个参数 “snapshot” 参数传递。否则此参数将为 undefined。
+
 * 中文与英文之间加空格
   
   ✅
@@ -25,16 +35,6 @@
   ❌
   > 今天达到了 39.5° 的高温
   
-* 全角（中文）符号与其他字符间不加空格，半角（英文）符号与其他字符间加空格
-
-  注：`` 为半角符号
-
-  ✅
-  > 如果组件实现了 `getSnapshotBeforeUpdate()` 生命周期（不常用），则它的返回值将作为 `componentDidUpdate()` 的第三个参数“snapshot”参数传递。否则此参数将为 undefined。
-
-  ❌
-  > 如果组件实现了`getSnapshotBeforeUpdate()`生命周期（不常用），则它的返回值将作为`componentDidUpdate()`的第三个参数 “snapshot” 参数传递。否则此参数将为 undefined。
-
 * 链接与正文之间要有空格
 
   ✅
