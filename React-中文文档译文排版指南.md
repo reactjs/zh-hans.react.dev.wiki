@@ -1,4 +1,10 @@
 >以下规范基于[中文文案排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md)修改而成。翻译前，请认真熟记此文档，以免提交不符合规范的翻译。
+
+## PR 标题
+
+* 请修改为 docs(cn): translate 完整的文件路径 into Chinese
+* PR 标题不要出现中文
+
 ## 空格问题
 
 * 全角（中文）符号与其他字符间不加空格，半角（英文）符号与其他字符间加空格（**空格问题在 Markdown 渲染没有问题的情况下优先遵循此原则**）
@@ -44,13 +50,21 @@
   > 这是[React Hook](https://zh-hans.reactjs.org/docs/hooks-state.html)中关于 `useState` 的介绍。你可以在[函数组件](https://zh-hans.reactjs.org/docs/components-and-props.html)中使用 `state`。
   
 
-## 符号标点
+## 标点符号
 
 * 所有半角（英文）符号，请转为使用全角（中文）符号
 * 数字使用半角字符
 * -- 破折号，请使用全角 —— 替代
 * 缩写与原文保持一致
-
+* 中文标点符号和汉字之间的位置不要有 Markdown 标记。应通过标点符号外移或添加空格避免渲染问题。<br>
+  ❌<br>
+ ```markdown
+**示例：**文档...
+```
+ ✅<br>
+ ```markdown
+**示例**：文档...
+```
 ## 行数问题
 
 * 请保持与原文行行对应
@@ -65,11 +79,6 @@
 ## 代码
 
 * 代码中的注释与内容一并翻译
-
-## PR 标题
-
-* 请修改为 docs(cn): translate 完整的文件路径 into Chinese
-* PR 标题不要出现中文
 
 ## 译注
 
