@@ -1,4 +1,4 @@
->以下规范基于 [中文文案排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md) 修改而成。翻译前，请认真熟记此文档，以免提交不符合规范的翻译。
+> 以下规范基于 [中文文案排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md) 修改而成。翻译前，请认真熟记此文档，以免提交不符合规范的翻译。
 
 ## PR 标题
 
@@ -96,7 +96,7 @@
 
 ## 行数问题
 
-* 请保持与原文行行对应
+* 请保持与原文在内容上行行对应
 * 如果原文多行，请尽量与原文保持行数一致；如无法保持，使用空行补齐
 * 如原文空行有问题，请与原文保持一致，不要擅自修改。（请提 PR 给原文）
 
