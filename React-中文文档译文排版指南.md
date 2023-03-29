@@ -52,6 +52,13 @@
   ❌
   > 这是[React Hook](https://zh-hans.reactjs.org/docs/hooks-state.html)中关于 `useState` 的介绍。你可以在[函数组件](https://zh-hans.reactjs.org/docs/components-and-props.html)中使用 `state`。
   
+* [单句](https://baike.baidu.com/item/单句/5043178) 内 **加粗或者倾斜** 的词语、短语，为了凸显其强调作用和专有地位，以及字体的相关考虑，需要在前后加上空格。
+
+ ✅
+  > 我是 **示例**。
+
+  ❌
+  > 我是**示例**。
 
 ## 标点符号
 
@@ -73,7 +80,7 @@
 **示例**：文档...
 ```
 
-* 超链接文本**末尾**的标点符号无论原文如何，一律移至超链接外。
+* 超链接文本 **末尾** 的标点符号无论原文如何，一律移至超链接外。
 
 ❌
 
