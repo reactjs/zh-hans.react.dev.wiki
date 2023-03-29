@@ -1,4 +1,4 @@
->以下规范基于[中文文案排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md)修改而成。翻译前，请认真熟记此文档，以免提交不符合规范的翻译。
+>以下规范基于 [中文文案排版指南](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md) 修改而成。翻译前，请认真熟记此文档，以免提交不符合规范的翻译。
 
 ## PR 标题
 
@@ -72,6 +72,21 @@
  ```markdown
 **示例**：文档...
 ```
+
+* 超链接文本**末尾**的标点符号无论原文如何，一律移至超链接外。
+
+❌
+
+ ```markdown
+[React 中文文档非常棒！](https://github.com/reactjs/zh-hans.react.dev)
+```
+
+✅
+
+ ```markdown
+[React 中文文档非常棒](https://github.com/reactjs/zh-hans.react.dev)！
+```
+
 ## 行数问题
 
 * 请保持与原文行行对应
