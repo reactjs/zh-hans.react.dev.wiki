@@ -2,7 +2,10 @@
 
 ## PR 标题
 
-* 请修改为 docs(cn): translate 完整的文件路径 into Chinese
+* 首次翻译的 PR 应统一为 docs(cn): translate `section`/`title` into Chinese
+
+  例如：`docs(cn): translate reference/react/useId into Chinese`
+
 * PR 标题不要出现中文
 
 ## 空格问题
@@ -56,12 +59,16 @@
 * 数字使用半角字符
 * -- 破折号，请使用全角 —— 替代
 * 缩写与原文保持一致
-* 中文标点符号和汉字之间的位置不要有 Markdown 标记。应通过标点符号外移或添加空格避免渲染问题。<br>
-  ❌<br>
+* 中文标点符号和汉字之间的位置不要有 Markdown 标记。应通过标点符号外移或添加空格避免渲染问题。
+
+ ❌
+
  ```markdown
 **示例：**文档...
 ```
- ✅<br>
+
+✅
+
  ```markdown
 **示例**：文档...
 ```
