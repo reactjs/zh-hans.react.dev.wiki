@@ -1,2 +1,2 @@
 Translation Progress: https://github.com/reactjs/zh-hans.reactjs.org/discussions/1089 <br>
-译文规范：[React 中文文档译文规范](https://github.com/reactjs/zh-hans.reactjs.org/wiki/React-%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3%E8%AF%91%E6%96%87%E6%8E%92%E7%89%88%E6%8C%87%E5%8D%97)
+译文规范：[React 中文文档译文规范](https://github.com/reactjs/zh-hans.reactjs.org/wiki/React-Translation-Guide)
