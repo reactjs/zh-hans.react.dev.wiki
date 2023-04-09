@@ -8,6 +8,16 @@
 
 * PR 标题不要出现中文
 
+## 斜体与加粗
+
+* 如果原文出现了斜体，翻译为中文时统一修改为加粗。
+
+  ✅
+  > 更好的解决方法是将 `searchOptions` 对象声明移到 `useMemo` 计算函数的 **内部**。
+
+  ❌
+  > 更好的解决方法是将 `searchOptions` 对象声明移到 `useMemo` 计算函数的 *内部*。
+
 ## 空格问题
 
 * 全角（中文）符号与其他字符间不加空格，半角（英文）符号与其他字符间加空格（**空格问题在 Markdown 渲染没有问题的情况下优先遵循此原则**）
@@ -52,7 +62,7 @@
   ❌
   > 这是[React Hook](https://zh-hans.reactjs.org/docs/hooks-state.html)中关于 `useState` 的介绍。你可以在[函数组件](https://zh-hans.reactjs.org/docs/components-and-props.html)中使用 `state`。
   
-* [单句](https://baike.baidu.com/item/单句/5043178) 内 **加粗或者倾斜** 的词语、短语，为了凸显其强调作用和专有地位，以及字体的相关考虑，需要在前后加上空格。[相关讨论](https://github.com/reactjs/zh-hans.react.dev/discussions/1109)。
+* [单句](https://baike.baidu.com/item/单句/5043178) 内 **加粗** 的词语、短语，为了凸显其强调作用和专有地位，以及字体的相关考虑，需要在前后加上空格。[相关讨论](https://github.com/reactjs/zh-hans.react.dev/discussions/1109)。
 
  ✅
   > 我是 **示例**。
