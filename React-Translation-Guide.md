@@ -6,11 +6,11 @@
 
   例如：`docs(cn): translate reference/react/useId into Chinese`
   
-  这是因为这个 PR 会链接到任务列表，形式应保持统一。这也便于后来者辨认出第一次翻译的提交是哪一个。
+  这是因为这个 PR 会链接到任务列表，形式应保持统一。这也便于后来者辨认出第一次翻译的提交是哪一个
 
-* 其他 PR 标题应遵循一般的 commit 规范，标题中至少说明此次 PR 的具体目的。在标题中完整写出文件路径是非必须的。
+* 其他 PR 标题应遵循一般的 commit 规范，标题中至少说明此次 PR 的具体目的。在标题中完整写出文件路径是非必须的
   
-  例如：`fix typos`、`chore: uniform docs' format`等
+  例如：`fix typos`、`chore: uniform docs' format` 等
 
 * PR 标题一般不要出现中文
 
