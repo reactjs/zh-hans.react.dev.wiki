@@ -20,6 +20,8 @@
 |          data           |      数据       |
 |       Declarative       |     声明式      |
 |      derived state      |    派生状态     |
+| development / production | 开发环境/生产环境 |
+| DevTools| 开发者工具 |
 |        Elements         |      元素       |
 |  Embedding Expressions  |   嵌入表达式    |
 |     escape hatches      |    应急方案     |
