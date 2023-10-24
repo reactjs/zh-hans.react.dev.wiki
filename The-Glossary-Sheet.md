@@ -106,7 +106,7 @@
 |  Web Components  |          |
 |     wrapper      |          |
 
-## 不需翻译的链接：
+## 不需翻译的链接
 
 - Wikipedia
 - MDN
