@@ -26,6 +26,9 @@
 |  Embedding Expressions  |   嵌入表达式    |
 |     escape hatches      |    应急方案     |
 |    External Plugins     |    外部插件     |
+| fallback (adj.) https://github.com/reactjs/zh-hans.react.dev/issues/1356 | 后备（的）|
+| fallback (n.) | 后备方案 |
+| fallback (v.) | 回退 |
 |   Function component    |    函数组件     |
 |  Functional Components  |   函数式组件    |
 |   function signature    |    函数签名     |
@@ -83,7 +86,6 @@
 | Create React App |          |
 |       DOM        |          |
 |      Effect      |  副作用  |
-|     fallback     |       |
 |      Fiber       |          |
 |    fragments     |          |
 |     Good/Bad     |          |
