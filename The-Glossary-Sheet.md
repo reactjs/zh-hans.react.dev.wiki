@@ -7,7 +7,7 @@
 ## React 中英文对照表
 
 |          术语           |      译文       |
-| :---------------------: | :-------------: |
+| :--------------------- | :------------- |
 |         asserts         |      断言       |
 |       Application       |      应用       |
 |     breaking change     |   破坏性更改    |
@@ -26,7 +26,7 @@
 |  Embedding Expressions  |   嵌入表达式    |
 |     escape hatches      |    应急方案     |
 |    External Plugins     |    外部插件     |
-| fallback (adj.) https://github.com/reactjs/zh-hans.react.dev/issues/1356 | 后备（的）|
+| fallback (adj.)  | 后备（的）[#1356](https://github.com/reactjs/zh-hans.react.dev/issues/1356) |
 | fallback (n.) | 后备方案 |
 | fallback (v.) | 回退 |
 |   Function component    |    函数组件     |
@@ -54,7 +54,7 @@
 通用
 
 |       原文        |       译文        |
-| :---------------: | :---------------: |
+| :--------------- | :--------------- |
 |   Code linters    |   代码检查工具    |
 |      example      |       示例        |
 |    For example    |       例如        |
@@ -77,7 +77,7 @@
 - 中文文档中，术语的大小写和单复数请跟下表保持一致，例如原文的 `props` 不需要改为单数。
 
 |       术语       | 可选翻译 |
-| :--------------: | :------: |
+| :-------------- | :------ |
 |    Attributes    |          |
 |      bundle      |          |
 |      class       |          |
