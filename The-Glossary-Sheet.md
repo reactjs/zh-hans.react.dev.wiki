@@ -35,6 +35,7 @@
 |           HOC           | 高阶函数（HOC） |
 | higher-order-component  |    高阶函数     |
 |     Handling Events     |    事件处理     |
+| imperative handle | 命令式句柄 |
 |       Inheritance       |      继承       |
 |         Legacy          |      过时       |
 |       local state       |   内部 state    |
