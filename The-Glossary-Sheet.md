@@ -19,6 +19,7 @@
 | Cross-Cutting Concerns  |   横切关注点    |
 |          data           |      数据       |
 |       Declarative       |     声明式      |
+| derective | 指示符 |
 |      derived state      |    派生状态     |
 | development / production | 开发环境/生产环境 |
 | DevTools| 开发者工具 |
