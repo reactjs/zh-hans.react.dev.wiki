@@ -49,6 +49,10 @@
 |    shallow rendering    |    浅层渲染     |
 |   Stateful Component    |   有状态组件    |
 |         syntax          |      语法       |
+| [taint](https://github.com/reactjs/zh-hans.react.dev/issues/1359) (n.) | 污点 |
+| taint (v.) | 污染 |
+| tainted (adj.) | 被污染的 |
+| tainting (adj.) | 污点标记 | 
 |      Third Plugins      |   第三方插件    |
 | uncontrolled components |   非受控组件    |
 |      Vendor Prefix      |   浏览器引擎    |
