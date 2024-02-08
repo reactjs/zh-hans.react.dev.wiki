@@ -25,7 +25,7 @@
 | DevTools| 开发者工具 |
 |        Elements         |      元素       |
 |  Embedding Expressions  |   嵌入表达式    |
-|     escape hatches      |    应急方案     |
+|     escape hatches      |    脱围机制     |
 |    External Plugins     |    外部插件     |
 | fallback (adj.)  | 后备（的）[#1356](https://github.com/reactjs/zh-hans.react.dev/issues/1356) |
 | fallback (n.) | 后备方案 |
