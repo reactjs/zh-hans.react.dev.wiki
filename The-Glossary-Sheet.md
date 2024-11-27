@@ -56,6 +56,7 @@
 |      Third Plugins      |   第三方插件    |
 | uncontrolled components |   非受控组件    |
 |      Vendor Prefix      |   浏览器引擎    |
+| channel | 渠道 |
 
 通用
 
