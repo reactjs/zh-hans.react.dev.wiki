@@ -76,6 +76,7 @@
 |     Tutorial      |       教程        |
 | Try it on CodePen | 在 CodePen 上尝试 |
 |    What's next    |     下节预告      |
+|    Troubleshooting    |     故障排除      |
 
 ## 有时无需翻译的内容
 
