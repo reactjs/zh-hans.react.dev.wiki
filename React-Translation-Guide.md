@@ -147,6 +147,12 @@
 
 * 非注释的内容一般也认为需要翻译，如 `<button>Submit</button>` 应当翻译为 `<button>提交</button>`。
 
+## 报错信息
+
+不用翻译。因为这个是真实的报错信息，翻译后和实际情况对应不上会很奇怪。
+
+例如 `Warning: The current testing environment is not configured to support act(…)` 不用翻译，保持原样就好。
+
 ## 译注
 
 * 译注引用采用上角标的形式，译注请放置在文章最下方
